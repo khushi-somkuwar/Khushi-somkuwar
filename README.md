@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Khushi Somkuwar 👋
 
-<!--
-**khushi-somkuwar/Khushi-somkuwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Django Developer | MCA Student
 
-Here are some ideas to get you started:
+I'm an MCA student and aspiring Python Developer interested in web development and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing MCA
+- 💻 Knowledge of Python, Django, HTML, CSS and SQL
+- 🌱 Learning Flask, FastAPI and REST APIs
+- 🚀 Interested in building web applications
+
+### Technical Skills
+- Python
+- Django
+- HTML5
+- CSS3
+- SQL
+- MySQL
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+
+### Projects
+- Blog Application – Python and Django
+- Employee Management System – Django
+- CRUD Application – Python and Django
+
+### Connect With Me
+- LinkedIn: https://www.linkedin.com/in/khushi-somkuwar-b8b933366/
